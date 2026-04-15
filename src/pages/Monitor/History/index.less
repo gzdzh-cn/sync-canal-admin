@@ -1,0 +1,71 @@
+.monitor-history {
+  padding: 16px;
+
+  .filter-card {
+    margin-bottom: 16px;
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .filter-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+
+      .label {
+        white-space: nowrap;
+        color: var(--td-text-color-secondary);
+      }
+    }
+
+    .filter-actions {
+      display: flex;
+      gap: 8px;
+      margin-left: auto;
+    }
+  }
+
+  .position-card {
+    .position-list {
+      max-height: 500px;
+      overflow-y: auto;
+    }
+
+    .position-item {
+      padding: 12px;
+      border-bottom: 1px solid var(--td-component-border);
+
+      &:last-child {
+        border-bottom: none;
+      }
+
+      .target-name {
+        font-weight: 500;
+        margin-bottom: 4px;
+      }
+
+      .position-value {
+        font-size: 12px;
+        color: var(--td-text-color-secondary);
+        font-family: monospace;
+        margin-bottom: 4px;
+      }
+
+      .position-time {
+        font-size: 12px;
+        color: var(--td-text-color-placeholder);
+      }
+    }
+  }
+
+  .timeline-card {
+    .position {
+      font-family: monospace;
+      font-size: 12px;
+    }
+  }
+}
