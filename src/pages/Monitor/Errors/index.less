@@ -1,0 +1,115 @@
+.monitor-errors {
+  padding: 16px;
+
+  .filter-card {
+    margin-bottom: 16px;
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .filter-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+
+      .label {
+        white-space: nowrap;
+        color: var(--td-text-color-secondary);
+      }
+    }
+
+    .filter-actions {
+      display: flex;
+      gap: 8px;
+      margin-left: auto;
+    }
+  }
+
+  .stats-card {
+    margin-bottom: 16px;
+
+    .stats-row {
+      display: flex;
+      gap: 48px;
+
+      .stat-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        .label {
+          font-size: 13px;
+          color: var(--td-text-color-secondary);
+        }
+
+        .value {
+          font-size: 24px;
+          font-weight: 600;
+        }
+
+        &.success .value {
+          color: var(--td-success-color);
+        }
+
+        &.warning .value {
+          color: var(--td-warning-color);
+        }
+
+        &.error .value {
+          color: var(--td-error-color);
+        }
+      }
+    }
+  }
+
+  .table-card {
+    .table-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+
+      .title {
+        font-size: 16px;
+        font-weight: 500;
+      }
+    }
+
+    .action-buttons {
+      display: flex;
+      gap: 8px;
+    }
+  }
+
+  .error-detail {
+    .error-section {
+      margin-top: 24px;
+
+      h4 {
+        margin-bottom: 8px;
+        color: var(--td-text-color-primary);
+      }
+
+      .error-message,
+      .stack-trace {
+        padding: 12px;
+        background: var(--td-bg-color-container-hover);
+        border-radius: var(--td-radius-default);
+        overflow-x: auto;
+        font-family: monospace;
+        font-size: 12px;
+        white-space: pre-wrap;
+        word-break: break-all;
+      }
+    }
+
+    .error-actions {
+      margin-top: 24px;
+      text-align: right;
+    }
+  }
+}

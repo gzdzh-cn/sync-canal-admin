@@ -1,0 +1,92 @@
+.monitor-dashboard {
+  padding: 16px;
+
+  .chart-row {
+    margin-top: 16px;
+
+    // 确保两列高度一致
+    .t-col {
+      display: flex;
+    }
+  }
+
+  .chart-card {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+    .t-card__body {
+      padding: 16px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .stats-summary {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--td-component-border);
+
+      .stat-item {
+        text-align: center;
+
+        .label {
+          display: block;
+          font-size: 12px;
+          color: var(--td-text-color-secondary);
+          margin-bottom: 4px;
+        }
+
+        .value {
+          font-size: 20px;
+          font-weight: 600;
+        }
+
+        &.success .value {
+          color: var(--td-success-color);
+        }
+
+        &.error .value {
+          color: var(--td-error-color);
+        }
+      }
+    }
+  }
+
+  .table-card {
+    margin-top: 16px;
+  }
+
+  .quick-actions {
+    margin-top: 16px;
+
+    .action-buttons {
+      display: flex;
+      gap: 24px;
+
+      .action-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        padding: 16px 24px;
+        border: 1px solid var(--td-component-border);
+        border-radius: var(--td-radius-default);
+        cursor: pointer;
+        transition: all 0.2s;
+
+        &:hover {
+          border-color: var(--td-brand-color);
+          color: var(--td-brand-color);
+          background: var(--td-brand-color-light);
+        }
+
+        span {
+          font-size: 13px;
+        }
+      }
+    }
+  }
+}

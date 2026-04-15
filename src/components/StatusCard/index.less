@@ -1,0 +1,57 @@
+.status-card {
+  .status-card-content {
+    padding: 8px 0;
+  }
+
+  .status-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+  }
+
+  .status-card-title {
+    font-size: 13px;
+    color: var(--td-text-color-secondary);
+  }
+
+  .status-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: var(--td-bg-color-container-hover);
+  }
+
+  .status-card-value {
+    display: flex;
+    align-items: baseline;
+    margin-bottom: 8px;
+
+    .value {
+      font-size: 28px;
+      font-weight: 600;
+      color: var(--td-text-color-primary);
+      line-height: 1.2;
+    }
+
+    .suffix {
+      margin-left: 4px;
+      font-size: 14px;
+      color: var(--td-text-color-secondary);
+    }
+  }
+
+  .status-card-trend {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+
+    .trend-value {
+      color: var(--td-text-color-secondary);
+    }
+  }
+}
